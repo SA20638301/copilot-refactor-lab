@@ -1,4 +1,6 @@
-# A basic bubble sort function
+"""Utility functions for sorting numbers and summing squared values."""
+
+
 # This function has been refactored to stop early when no swaps are needed.
 def bubble_sort(numbers):
     """Sort an iterable of comparable values using bubble sort.
@@ -13,6 +15,7 @@ def bubble_sort(numbers):
 
     for end in range(len(sorted_numbers) - 1, 0, -1):
         swapped = False
+
         for index in range(end):
             if sorted_numbers[index] > sorted_numbers[index + 1]:
                 sorted_numbers[index], sorted_numbers[index + 1] = (
